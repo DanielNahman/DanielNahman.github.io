@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daniel - Senior AI Product Manager | Building AI products that ship and scale">
+    <meta name="keywords" content="Product Manager, AI, GenAI, AWS, Cloud, LLM, Machine Learning">
+    <title>Daniel | Senior AI Product Manager</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>Daniel<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-particles" id="particles"></div>
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">Daniel</h1>
+                <div class="hero-title-wrapper">
+                    <h2 class="hero-title">Senior <span class="highlight">AI Product Manager</span></h2>
+                </div>
+                <p class="hero-subtitle">
+                    I sit at the intersection of <span class="typed-text" id="typed-text"></span>
+                    <span class="cursor">|</span>
+                </p>
+                <p class="hero-description">
+                    Helping companies turn vague AI ideas into concrete, measurable products that ship — and scale.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-count="20">0</span>+
+                        <span class="stat-label">AI Products Launched</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="6">0</span>+
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="50">0</span>+
+                        <span class="stat-label">Enterprise Clients</span>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Get in Touch</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#products" class="btn btn-secondary">
+                        <span>View My Work</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-container">
+                    <div class="hero-image-placeholder">
+                        <i class="fas fa-user"></i>
+                        <span>Your Photo</span>
+                    </div>
+                    <div class="hero-badge badge-aws">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <div class="hero-badge badge-ai">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="hero-badge badge-cloud">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator">
+            <span>Scroll</span>
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">01.</span> About Me
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">
+                        I'm a <strong>Senior Product Manager (AI & Cloud)</strong> who sits at the intersection of
+                        business, data, and engineering.
+                    </p>
+                    <p>
+                        Today I work at <strong>CommIT</strong>, an <span class="highlight-text">AWS Premier Tier Partner</span>,
+                        where I lead end-to-end delivery of AI and software products for multiple enterprise clients.
+                        I run product assessments, define PRDs and UX flows, shape AWS architectures with our solution
+                        architects, and work closely with developers and ML engineers to make sure what we build in
+                        code matches the value promised to the business.
+                    </p>
+                    <p>
+                        My strength is combining <strong>business thinking</strong> (KPIs, ROI, adoption, workflows)
+                        with deep <strong>technical fluency</strong> (cloud architectures, data flows, LLM/GenAI
+                        capabilities, backend logic). I'm comfortable in conversations with C-level stakeholders
+                        and just as comfortable reviewing API contracts, data models, and edge cases with the team.
+                    </p>
+                    <div class="about-highlights">
+                        <h3>What I love working on:</h3>
+                        <ul class="highlight-list">
+                            <li>
+                                <i class="fas fa-robot"></i>
+                                <span>AI/GenAI products (LLMs, copilots, automation) on the cloud</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-chart-line"></i>
+                                <span>Data-driven features with clear KPIs and experimentation</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-users"></i>
+                                <span>Complex, multi-stakeholder products where alignment is critical</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-map"></i>
+                                <span>Turning messy requirements into clear, buildable roadmaps</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-id-card"></i>
+                        </div>
+                        <h3>Quick Facts</h3>
+                    </div>
+                    <div class="card-content">
+                        <div class="fact">
+                            <i class="fas fa-briefcase"></i>
+                            <div>
+                                <span class="fact-label">Current Role</span>
+                                <span class="fact-value">Senior AI Product Manager</span>
+                            </div>
+                        </div>
+                        <div class="fact">
+                            <i class="fas fa-building"></i>
+                            <div>
+                                <span class="fact-label">Company</span>
+                                <span class="fact-value">CommIT (AWS Premier Partner)</span>
+                            </div>
+                        </div>
+                        <div class="fact">
+                            <i class="fas fa-calendar"></i>
+                            <div>
+                                <span class="fact-label">Experience</span>
+                                <span class="fact-value">6.5+ Years</span>
+                            </div>
+                        </div>
+                        <div class="fact">
+                            <i class="fas fa-rocket"></i>
+                            <div>
+                                <span class="fact-label">Products Launched</span>
+                                <span class="fact-value">20+ AI & Software Products</span>
+                            </div>
+                        </div>
+                        <div class="fact">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span class="fact-label">Location</span>
+                                <span class="fact-value">Israel</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">02.</span> Experience
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker current">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-company">
+                                <h3>CommIT</h3>
+                                <span class="company-badge">AWS Premier Tier Partner</span>
+                            </div>
+                            <span class="timeline-date">2024 - Present</span>
+                        </div>
+                        <h4 class="timeline-role">Senior AI Product Manager</h4>
+                        <p class="timeline-description">
+                            Leading end-to-end delivery of AI and software products for multiple enterprise clients.
+                            Running product assessments, defining PRDs and UX flows, shaping AWS architectures,
+                            and working closely with developers and ML engineers.
+                        </p>
+                        <div class="timeline-achievements">
+                            <div class="achievement">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Led and launched multiple AI products from PoC to production</span>
+                            </div>
+                            <div class="achievement">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Defined product strategies for enterprise GenAI solutions</span>
+                            </div>
+                            <div class="achievement">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Collaborated with C-level stakeholders on AI transformation</span>
+                            </div>
+                        </div>
+                        <div class="timeline-tech">
+                            <span class="tech-tag">AWS</span>
+                            <span class="tech-tag">GenAI</span>
+                            <span class="tech-tag">LLMs</span>
+                            <span class="tech-tag">Product Strategy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <i class="fas fa-fighter-jet"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-company">
+                                <h3>Israeli Air Force</h3>
+                                <span class="company-badge military">Military Service</span>
+                            </div>
+                            <span class="timeline-date">2018 - 2024</span>
+                        </div>
+                        <h4 class="timeline-role">Senior Product Manager - MLOps Systems</h4>
+                        <p class="timeline-description">
+                            Led development of MLOps systems for UAV (Unmanned Aerial Vehicle) operations.
+                            Managed complex product lifecycles in a high-stakes defense environment,
+                            ensuring mission-critical systems met rigorous standards.
+                        </p>
+                        <div class="timeline-achievements">
+                            <div class="achievement">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Developed MLOps infrastructure for autonomous systems</span>
+                            </div>
+                            <div class="achievement">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Managed mission-critical AI/ML product deployments</span>
+                            </div>
+                            <div class="achievement">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Led cross-functional teams in defense technology</span>
+                            </div>
+                        </div>
+                        <div class="timeline-tech">
+                            <span class="tech-tag">MLOps</span>
+                            <span class="tech-tag">UAV Systems</span>
+                            <span class="tech-tag">AI/ML</span>
+                            <span class="tech-tag">Defense Tech</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-company">
+                                <h3>Israeli Air Force</h3>
+                                <span class="company-badge military">Military Service</span>
+                            </div>
+                            <span class="timeline-date">2018 - 2021</span>
+                        </div>
+                        <h4 class="timeline-role">Data Product Manager</h4>
+                        <p class="timeline-description">
+                            Started career in data product management, building foundational skills in
+                            data-driven decision making, analytics infrastructure, and translating
+                            complex technical requirements into actionable products.
+                        </p>
+                        <div class="timeline-achievements">
+                            <div class="achievement">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Built data products for operational intelligence</span>
+                            </div>
+                            <div class="achievement">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Established data governance and quality frameworks</span>
+                            </div>
+                            <div class="achievement">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Developed analytics dashboards for decision support</span>
+                            </div>
+                        </div>
+                        <div class="timeline-tech">
+                            <span class="tech-tag">Data Analytics</span>
+                            <span class="tech-tag">BI Tools</span>
+                            <span class="tech-tag">Data Governance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">03.</span> Skills & Expertise
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-category" data-aos="fade-up">
+                    <div class="skill-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI & Machine Learning</h3>
+                    <div class="skill-tags">
+                        <span>Large Language Models (LLMs)</span>
+                        <span>Generative AI</span>
+                        <span>MLOps</span>
+                        <span>AI Copilots</span>
+                        <span>Prompt Engineering</span>
+                        <span>Computer Vision</span>
+                        <span>NLP</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-icon">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <h3>Cloud & Infrastructure</h3>
+                    <div class="skill-tags">
+                        <span>AWS Architecture</span>
+                        <span>Cloud Solutions</span>
+                        <span>Serverless</span>
+                        <span>Data Pipelines</span>
+                        <span>API Design</span>
+                        <span>Microservices</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3>Product Management</h3>
+                    <div class="skill-tags">
+                        <span>Product Strategy</span>
+                        <span>PRD Writing</span>
+                        <span>Roadmap Planning</span>
+                        <span>User Research</span>
+                        <span>A/B Testing</span>
+                        <span>Agile/Scrum</span>
+                        <span>OKRs & KPIs</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Stakeholder Management</h3>
+                    <div class="skill-tags">
+                        <span>C-Level Communication</span>
+                        <span>Cross-functional Leadership</span>
+                        <span>Enterprise Sales Support</span>
+                        <span>Client Relations</span>
+                        <span>Workshop Facilitation</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="400">
+                    <div class="skill-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Data & Analytics</h3>
+                    <div class="skill-tags">
+                        <span>Data Modeling</span>
+                        <span>Business Intelligence</span>
+                        <span>SQL</span>
+                        <span>Data Visualization</span>
+                        <span>Metrics Design</span>
+                        <span>Experimentation</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="500">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Technical Fluency</h3>
+                    <div class="skill-tags">
+                        <span>API Contracts</span>
+                        <span>System Design</span>
+                        <span>Backend Logic</span>
+                        <span>Data Flows</span>
+                        <span>Technical Specs</span>
+                        <span>Code Review</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">04.</span> Featured Products
+            </h2>
+            <p class="section-subtitle">
+                A selection of AI and software products I've led from concept to production
+            </p>
+            <div class="products-grid">
+                <div class="product-card featured" data-aos="fade-up">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="product-overlay">
+                            <span class="product-status live">In Production</span>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3>Enterprise AI Copilot</h3>
+                        <p>
+                            Led development of an AI-powered assistant for enterprise workflows,
+                            leveraging LLMs to automate complex business processes and enhance
+                            productivity across multiple departments.
+                        </p>
+                        <div class="product-impact">
+                            <div class="impact-item">
+                                <span class="impact-value">40%</span>
+                                <span class="impact-label">Time Saved</span>
+                            </div>
+                            <div class="impact-item">
+                                <span class="impact-value">1000+</span>
+                                <span class="impact-label">Daily Users</span>
+                            </div>
+                        </div>
+                        <div class="product-tech">
+                            <span>AWS Bedrock</span>
+                            <span>LangChain</span>
+                            <span>RAG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <div class="product-overlay">
+                            <span class="product-status live">In Production</span>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3>Document Intelligence Platform</h3>
+                        <p>
+                            Built an AI-powered document processing system that extracts,
+                            classifies, and analyzes business documents with high accuracy.
+                        </p>
+                        <div class="product-tech">
+                            <span>AWS Textract</span>
+                            <span>GenAI</span>
+                            <span>OCR</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <i class="fas fa-drone"></i>
+                        </div>
+                        <div class="product-overlay">
+                            <span class="product-status">Defense Project</span>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3>UAV MLOps Platform</h3>
+                        <p>
+                            Developed comprehensive MLOps infrastructure for autonomous
+                            UAV systems, enabling rapid model deployment and monitoring.
+                        </p>
+                        <div class="product-tech">
+                            <span>MLOps</span>
+                            <span>Edge AI</span>
+                            <span>Real-time ML</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="product-overlay">
+                            <span class="product-status live">In Production</span>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3>Conversational AI Solution</h3>
+                        <p>
+                            Designed and shipped a customer-facing conversational AI
+                            that handles complex queries with human-like understanding.
+                        </p>
+                        <div class="product-tech">
+                            <span>NLU</span>
+                            <span>LLMs</span>
+                            <span>Intent Recognition</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <div class="product-overlay">
+                            <span class="product-status">Completed</span>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3>Predictive Analytics Dashboard</h3>
+                        <p>
+                            Created a data-driven analytics platform providing actionable
+                            insights and predictive capabilities for business decisions.
+                        </p>
+                        <div class="product-tech">
+                            <span>ML Models</span>
+                            <span>BI</span>
+                            <span>Data Viz</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card cta-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="cta-content">
+                        <div class="cta-icon">
+                            <i class="fas fa-plus-circle"></i>
+                        </div>
+                        <h3>20+ More Products</h3>
+                        <p>
+                            I've led and launched over 20 AI and software products.
+                            Want to learn more about specific projects?
+                        </p>
+                        <a href="#contact" class="btn btn-outline">Let's Talk</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">05.</span> Get In Touch
+            </h2>
+            <div class="contact-content">
+                <div class="contact-text">
+                    <h3>Let's Build Something Great Together</h3>
+                    <p>
+                        Whether you're looking to launch an AI product, need help with product strategy,
+                        or just want to chat about the future of AI — I'd love to hear from you.
+                    </p>
+                    <p>
+                        I'm always open to discussing new opportunities, interesting projects,
+                        or ways I can help your team succeed.
+                    </p>
+                </div>
+                <div class="contact-links">
+                    <a href="https://www.linkedin.com/in/daniel-nahman-990b09152" target="_blank" class="contact-link linkedin">
+                        <i class="fab fa-linkedin-in"></i>
+                        <span>Connect on LinkedIn</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    <a href="daniel.nahman@gmail.com" class="contact-link email">
+                        <i class="fas fa-envelope"></i>
+                        <span>Send an Email</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="https://github.com/YOUR-GITHUB" target="_blank" class="contact-link github">
+                        <i class="fab fa-github"></i>
+                        <span>View GitHub</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>Daniel<span class="logo-bracket">/&gt;</span>
+                </div>
+                <p class="footer-text">
+                    Designed & Built with passion
+                </p>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/YOUR-GITHUB" target="_blank" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:your.email@example.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Daniel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
